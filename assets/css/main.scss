@@ -49,3 +49,15 @@
   padding-left: 0;
   padding-right: 0;
 }
+
+:root {
+  --global-font-family: 'IBM Plex Mono', monospace;
+  --header-font-family: 'IBM Plex Mono', monospace;
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+.page__title,
+.masthead__menu a {
+  font-family: 'IBM Plex Mono', monospace !important;
+}
