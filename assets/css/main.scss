@@ -61,3 +61,38 @@ h1, h2, h3, h4, h5, h6,
 .masthead__menu a {
   font-family: 'IBM Plex Mono', monospace !important;
 }
+
+:root,
+:root[data-theme="dark"],
+:root[data-theme="light"] {
+  --global-bg-color: #000;
+  --global-text-color: #fff;
+  --global-link-color: #fff;
+  --global-masthead-link-color: #fff;
+}
+
+html,
+body,
+.masthead,
+.masthead__inner-wrap,
+#main,
+.page,
+.page__content {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+a,
+.masthead__menu a,
+.page__content a {
+  color: #fff !important;
+}
+
+a:hover,
+.masthead__menu a:hover {
+  color: #bbb !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #fff !important;
+}
