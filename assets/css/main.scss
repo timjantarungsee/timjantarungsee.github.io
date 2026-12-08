@@ -1,13 +1,6 @@
 ---
 ---
 
-/*
- * This file controls what is imported from /_sass
- *
- * Note that the files are processed in the order they are imported, so they are partly
-   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
- */
-
 @import
     "vendor/breakpoint/breakpoint",
 
@@ -42,7 +35,6 @@
     "vendor/font-awesome/brands"
 ;
 
-/* Widen content after removing the sidebar */
 .page {
   float: none;
   width: 100%;
@@ -68,7 +60,7 @@ h1, h2, h3, h4, h5, h6,
   --global-bg-color: #000;
   --global-text-color: #fff;
   --global-link-color: #fff;
-  --global-masthead-link-color: #fff;
+  --global-masthead-link-color: #40e0d0;
 }
 
 html,
@@ -85,14 +77,14 @@ body,
 a,
 .masthead__menu a,
 .page__content a {
-  color: #fff !important;
+  color: #40e0d0 !important;
 }
 
 a:hover,
 .masthead__menu a:hover {
-  color: #bbb !important;
+  color: #7fffe4 !important;   
 }
 
 h1, h2, h3, h4, h5, h6 {
-  color: #fff !important;
+  color: #ffd500 !important;
 }
