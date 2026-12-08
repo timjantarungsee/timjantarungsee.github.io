@@ -43,15 +43,15 @@
 }
 
 :root {
-  --global-font-family: 'IBM Plex Mono', monospace;
-  --header-font-family: 'IBM Plex Mono', monospace;
+  --global-font-family: 'Times New Roman', Times, serif;
+  --header-font-family: 'Times New Roman', Times, serif;
 }
 
 body,
 h1, h2, h3, h4, h5, h6,
 .page__title,
 .masthead__menu a {
-  font-family: 'IBM Plex Mono', monospace !important;
+  font-family: 'Times New Roman', Times, serif !important;
 }
 
 :root,
